@@ -1,0 +1,5 @@
+index=windows earliest=-24h
+| stats count latest(_time) AS lastEvent by source
+| eval age_seconds=now()-lastEvent
+| convert ctime(lastEvent)
+| sort - age_seconds

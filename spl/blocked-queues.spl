@@ -1,0 +1,2 @@
+index=_internal source=*metrics.log* group=queue blocked=true earliest=-60m
+| stats count latest(_time) AS lastBlocked by host name

@@ -1,0 +1,5 @@
+index=windows earliest=-60m
+| eval delay_sec=_indextime-_time
+| stats avg(delay_sec) AS avg_delay max(delay_sec) AS max_delay perc95(delay_sec) AS p95_delay by source
+| eval avg_delay=round(avg_delay,2), max_delay=round(max_delay,2), p95_delay=round(p95_delay,2)
+| sort - max_delay

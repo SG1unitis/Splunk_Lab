@@ -1,0 +1,7 @@
+| tstats count
+  from datamodel=Authentication.Authentication
+  where Authentication.action="failure"
+  by Authentication.user Authentication.src Authentication.dest
+| where count >= 5
+| rename "Authentication.*" AS *
+| sort - count
