@@ -2,10 +2,6 @@
 
 Home lab construit pour travailler une chaîne Splunk de bout en bout : collecte Windows, qualité d’intégration, normalisation CIM, détection, alerting, API REST, administration centralisée des Universal Forwarders et supervision de la plateforme.
 
-> **Statut :** chaîne Builder principale implémentée et documentée.  
-> **À reprendre :** scénarios contrôlés de panne / troubleshooting à l’aveugle.  
-> **Runbook :** V1 opérationnelle, à enrichir avec les incidents réellement rejoués.
-
 ## Objectifs
 
 Ce projet vise à démontrer une méthode Builder reproductible :
@@ -240,23 +236,4 @@ Ce projet est un **home lab standalone**. Il ne revendique pas :
 
 Les détections doivent donc être comprises comme :
 
-> **Validated in lab — production tuning required.**
-
-## Roadmap
-
-- [x] Infrastructure / Splunk / Universal Forwarder
-- [x] Ingestion Windows
-- [x] Qualité d’intégration et Add-ons
-- [x] CIM / Data Models
-- [x] Détections
-- [x] REST API
-- [x] Deployment Server
-- [x] Supervision de la plateforme
-- [ ] Pannes volontaires / troubleshooting à l’aveugle — à reprendre
-- [x] Documentation Builder
-- [x] Preuves visuelles GitHub
-- [ ] Enrichir le runbook avec les incidents réellement rejoués
-
-## Note de sécurité
-
-Les fichiers de configuration publiés ici correspondent à un réseau de laboratoire privé RFC1918. Aucun mot de passe, token, certificat privé ou secret ne doit être ajouté au dépôt.
+> **Validé en lab — tuning en production requis.**
