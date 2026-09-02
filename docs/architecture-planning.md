@@ -599,39 +599,8 @@ Ce point est conservé comme sujet de troubleshooting/performance et ne doit pas
                                                         Builder Platform Health
 ```
 
----
 
-# 13. Planning global du lab
 
-Le planning ci-dessous reflète l’ordre réel de construction.
-
-| Étape | Bloc | Résultat / objectif | État |
-|---:|---|---|---|
-| 1–5 | Infrastructure / Splunk / UF / ingestion | Installer le socle et faire circuler les premières données | ✅ Terminé |
-| 6 | Qualité d’intégration Windows | Corriger sources, sourcetypes, TAs et extractions | ✅ Terminé |
-| 7 | CIM / Data Models / accélération | Normaliser Endpoint et Authentication | ✅ Terminé |
-| 8 | Détections | Construire et tester trois règles | ✅ Terminé |
-| 9 | REST API | Search Jobs, alertes, Python, automatisation | ✅ Terminé |
-| 10 | Deployment Server | Centraliser inputs/outputs et gérer le cycle de vie | ✅ Terminé |
-| 11 | Supervision plateforme | UF, ingestion, indexes, scheduler, Monitoring Console | ✅ Terminé |
-| 12 | Pannes volontaires / troubleshooting | Diagnostiquer des défauts contrôlés à l’aveugle | ⏸ En pause |
-| 13 | Livrables Builder | Formaliser stratégie, runbook, règles, architecture | ✅ Terminé |
-| 14 | GitHub / portfolio | Transformer le lab en preuve publique structurée | ✅ Terminé |
-| 15 | Synthèse compétences ↔ réalisations | Relier une fiche de poste aux réalisations concrètes du lab | ⏳ Hors périmètre du dépôt |
-
----
-
-# 14. État détaillé de l’étape 13
-
-```text
-13.1 Stratégie de mise sous supervision    ✅
-13.2 Runbook Builder V1                    ✅
-13.3 Documentation des règles             ✅
-13.4 Architecture + planning Builder       ✅ présent document
-13.5 Assemblage / contrôle des livrables   ✅
-```
-
-Le runbook restera en V1 tant que l’étape 12 n’aura pas été réellement rejouée.
 
 ---
 
@@ -915,10 +884,6 @@ supervision
 automatisation
 documentation
 ```
-
-mais pas une expérience de dimensionnement ou d’exploitation d’une architecture Splunk distribuée de production.
-
----
 
 # 21. Résultat Builder démontré
 
