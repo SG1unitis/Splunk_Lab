@@ -3,8 +3,6 @@
 **Version :** 1.0  
 **Date :** 17 août 2026  
 **Périmètre :** plateforme Splunk du lab Builder  
-**Statut :** finalisé à partir des contrôles réellement mis en place à l’étape globale 11
-
 ---
 
 ## 1. Objectif
